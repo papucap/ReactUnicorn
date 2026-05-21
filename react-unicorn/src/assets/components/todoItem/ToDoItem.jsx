@@ -1,9 +1,10 @@
 import { memo } from "react";
+import '../styles/global.css'
+import './ToDoItem.css'
 
 const ToDoItem = memo(function ToDoItem({ todo, onToggle, onDelete }) {
     return (
-        <li className="list-group-item d-flex align-items-center gap-2">
-
+    <li className="list-group-item d-flex align-items-center gap-2">
       
       <input
         type="checkbox"

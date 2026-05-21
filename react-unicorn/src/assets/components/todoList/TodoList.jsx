@@ -1,5 +1,7 @@
 import { useState, useCallback, useRef } from "react";
 import ToDoItem from "../todoItem/ToDoItem";
+import '../todoList/TodoList.css'
+import '../styles/global.css'
 
 
 export default function TodoList() {
@@ -30,7 +32,7 @@ export default function TodoList() {
     return (
     <div className="card shadow-sm mx-auto mt-5" style={{ maxWidth: '480px' }}>
       <div className="card-header fw-semibold">
-        📋 Můj seznam úkolů
+        <h1>TO DO LIST</h1>
       </div>
 
       <div className="card-body">
